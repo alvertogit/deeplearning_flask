@@ -1,7 +1,10 @@
-FROM python:3.12-slim-bookworm
+FROM python:3.14-slim-trixie
 ENV PYTHONUNBUFFERED=1
 RUN apt-get update \
-    && apt-get install -y make \
+    && apt-get install -y --no-install-recommends \
+    build-essential \
+    libhdf5-dev \
+    make \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
 RUN mkdir -p /app

@@ -20,7 +20,7 @@ The goal is to deploy on [Flask] a [Deep Learning] model as a microservice. The 
 
 The code has been tested using:
 
-- [Python] (3.12): an interpreted high-level programming language for general-purpose programming.
+- [Python] (3.14): an interpreted high-level programming language for general-purpose programming.
 - [Jupyter Lab] (4.6): a web-based interactive development environment for [Jupyter Notebooks], code and data.
 - [Flask] (3.1): a microframework for [Python] based on Werkzeug, Jinja 2 and good intentions.
 - [Gunicorn] (27.0): a [Python] [WSGI] HTTP Server for UNIX.
@@ -28,7 +28,7 @@ The code has been tested using:
 - [Docker] (29.10): an open platform for developers and sysadmins to build, ship, and run distributed applications, whether on laptops, data center VMs, or the cloud.
 - [Docker Compose] (5.8): a tool for defining and running multi-container [Docker] applications.
 - [Keras] ([TensorFlow] built-in): a high-level neural networks API, written in [Python] and capable of running on top of [TensorFlow].
-- [TensorFlow] (2.21): an open source software [Deep Learning] library for high performance numerical computation using data flow graphs.
+- [TensorFlow] (2.22): an open source software [Deep Learning] library for high performance numerical computation using data flow graphs.
 - [Matplotlib] (3.11): a plotting library for [Python] and its numerical mathematics extension [NumPy].
 - [NumPy] (2.5): a library for [Python], adding support for large, multi-dimensional arrays and matrices, along with a large collection of high-level mathematical functions to operate on these arrays.
 - [Ruff] (0.17): An extremely fast Python linter and code formatter, written in Rust.
@@ -156,10 +156,9 @@ It is possible to execute tests of [Flask] microservice created with [pytest] fr
 ~/app# make test
 ...
 ============================= test session starts ==============================
-platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0
 rootdir: /app
 configfile: pyproject.toml
-plugins: anyio-4.15.1, platformdirs-4.13.4
 collected 2 items
 
 test_app.py ..                                                           [100%]
