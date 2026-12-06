@@ -4,10 +4,10 @@ on: [push, pull_request]
 
 jobs:
   tests:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     strategy:
       matrix:
-        python: [ "3.12" ]
+        python: [ "3.14" ]
 
     steps:
       - uses: actions/checkout@v7
